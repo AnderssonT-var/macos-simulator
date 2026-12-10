@@ -7,3 +7,6 @@ dist/
 .rsync-partial/
 u715637801@enfoco.media/
 deploy.sh
+
+# Grafo de conocimiento local (se regenera con: graphify update .)
+graphify-out/
