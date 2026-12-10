@@ -4,7 +4,7 @@ Un sistema de escritorio completo que funciona dentro del navegador, hecho con R
 No es una maqueta: las ventanas, los archivos, la terminal y las aplicaciones funcionan de verdad
 y todo lo que haces queda guardado en tu dispositivo.
 
-**Demo en vivo:** [anderssont-var.github.io/AnderssonT-var.github/demos/macos/](https://anderssont-var.github.io/AnderssonT-var.github/demos/macos/)
+**Demo en vivo:** [tovelsoftware.com/demos/macos/](https://tovelsoftware.com/demos/macos/)
 
 > El diseño, los íconos, los fondos y la música son originales de Tovel. No usa marcas ni recursos de terceros.
 
@@ -93,4 +93,4 @@ Para generar la versión de producción: `npm run build` (la carpeta `dist/` fun
 - **1.0** — Primera versión (rama `v1-enfoco` de este repositorio).
 
 ---
-Desarrollado por A.T. · [Tovel](https://anderssont-var.github.io/AnderssonT-var.github/)
+Desarrollado por A.T. · [Tovel](https://tovelsoftware.com/)
