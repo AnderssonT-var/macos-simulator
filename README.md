@@ -90,7 +90,7 @@ Para generar la versión de producción: `npm run build` (la carpeta `dist/` fun
 ## Historial
 
 - **2.0** — Reescritura completa como Tovel OS: sistema de archivos, terminal y 16 aplicaciones funcionales.
-- **1.0** — Primera versión (etiqueta `v1-enfoco` en este repositorio).
+- **1.0** — Primera versión (rama `v1-enfoco` de este repositorio).
 
 ---
 Desarrollado por A.T. · [Tovel](https://anderssont-var.github.io/AnderssonT-var.github/)

@@ -136,6 +136,7 @@ export function Boot() {
       <Mark s={86} color="#F2542D" />
       <div className="boot-bar"><i style={{ width: p + '%' }} /></div>
       <small>Tovel OS</small>
+      <em>Desarrollado por A.T.</em>
     </div>
   );
 }
